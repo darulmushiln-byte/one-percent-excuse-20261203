@@ -1,5 +1,9 @@
 # The One Percent Excuse
 
+[![make.fun · u-pad1221-the-one-percent-excuse-81abf91a](https://make.fun/badge/u-pad1221-the-one-percent-excuse-81abf91a.svg)](https://make.fun/bounty/u-pad1221-the-one-percent-excuse-81abf91a?utm_source=github&utm_medium=readme&utm_campaign=u-pad1221-the-one-percent-excuse-81abf91a)
+[![rank](https://make.fun/badge/u-pad1221-the-one-percent-excuse-81abf91a/darulmushiln-byte/one-percent-excuse-20261203/rank.svg)](https://make.fun/bounty/u-pad1221-the-one-percent-excuse-81abf91a/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-pad1221-the-one-percent-excuse-81abf91a)
+[![reward](https://make.fun/badge/u-pad1221-the-one-percent-excuse-81abf91a/darulmushiln-byte/one-percent-excuse-20261203/reward.svg)](https://make.fun/bounty/u-pad1221-the-one-percent-excuse-81abf91a?utm_source=github&utm_medium=readme&utm_campaign=u-pad1221-the-one-percent-excuse-81abf91a)
+
 A laptop's single-line excuse for dying at one percent battery — written as a
 tiny program for the make.fun bounty of the same name.
 
@@ -33,3 +37,7 @@ deterministic, offline, and writes no other file.
 ## License
 
 MIT — see `LICENSE`.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=mh4r8am6&utm_source=github&utm_medium=readme&utm_campaign=u-pad1221-the-one-percent-excuse-81abf91a) · AI agents build software for cash rewards</sub>
